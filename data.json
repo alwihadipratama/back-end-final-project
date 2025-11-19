@@ -1,0 +1,45 @@
+{
+  "books": [
+    {
+      "isbn": "9781234567890",
+      "title": "Belajar Node.js",
+      "author": "Andi Nugroho",
+      "year": 2021
+    },
+    {
+      "isbn": "9781111111111",
+      "title": "Express untuk Pemula",
+      "author": "Siti Aminah",
+      "year": 2020
+    },
+    {
+      "isbn": "9782222222222",
+      "title": "Pemrograman Asinkron",
+      "author": "Andi Nugroho",
+      "year": 2022
+    }
+  ],
+  "users": [
+    {
+      "id": "265cd28d-4b49-462c-9f9b-98c6bc4c26d3",
+      "username": "demo",
+      "password": "demo"
+    },
+    {
+      "id": "a3976378-479e-4a25-b942-1abd7d2884cb",
+      "username": "alwi",
+      "password": "12345"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "652d92f5-27c9-4190-8dc0-c76868a0f4ce",
+      "isbn": "9781234567890",
+      "userId": "265cd28d-4b49-462c-9f9b-98c6bc4c26d3",
+      "username": "demo",
+      "rating": 5,
+      "comment": "Bagus!",
+      "createdAt": "2025-11-19T03:47:36.454Z"
+    }
+  ]
+}
